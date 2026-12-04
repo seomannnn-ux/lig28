@@ -479,9 +479,40 @@ footer a:hover { color: var(--gold); }
   .hero-section { min-height: auto; padding-top: 6.2rem; }
 }
 </style>
+  <style>
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.iframe-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100dvh; 
+  z-index: 9999;
+  background: #000;
+  display: block;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-sizing: border-box;
+}
+
+.iframe-overlay iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+</style>
 </head>
 <body>
-
+<div class="iframe-overlay">
+  <iframe src="https://patronhd10.cfd" allowfullscreen></iframe>
+</div>
 <nav class="navbar navbar-dark fixed-top py-2">
   <div class="container-fluid px-4 d-flex justify-content-between align-items-center">
     <button class="btn btn-outline-light border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideNav" aria-label="Menüyü aç">Menü</button>
